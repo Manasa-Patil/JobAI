@@ -8,7 +8,7 @@ export async function generateInterviewReport({jobDescription,selfDescription,re
      
     try{
        const response=await axios.post(
-        "http://localhost:3000/api/interview",
+        "https://jobai-ghx2.onrender.com/api/interview",
         formData,{
         headers:{
            "Content-Type":"multipart/form-data"
