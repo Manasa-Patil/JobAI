@@ -8,7 +8,8 @@ app.use(cookieParser());
 
 const allowedOrigins = [
     "http://localhost:5173",
-    "https://job-ai-q6ox.vercel.app"
+    "https://job-ai-q6ox.vercel.app",
+    "https://job-ai-coral.vercel.app"
 ];
 
 app.use(cors({
