@@ -27,7 +27,7 @@ export async function generateInterviewReport({jobDescription,selfDescription,re
 export async function getInterviewReportById(interviewId){
     try{
      const response=await axios.get(
-        `http://localhost:3000/api/interview/report/${interviewId}`,
+        `https://jobai-ghx2.onrender.com/api/interview/report/${interviewId}`,
         {
             withCredentials:true
         }
@@ -42,7 +42,7 @@ export async function getInterviewReportById(interviewId){
 export async function getAllInterviewReports(){
     try{
      const response=await axios.get(
-        "http://localhost:3000/api/interview/",
+        "https://jobai-ghx2.onrender.com/api/interview/",
         {
             withCredentials:true
         }
@@ -55,7 +55,7 @@ export async function getAllInterviewReports(){
 }
 
 export const generateResumePdf = async ({ interviewReportId }) => {
-    const response = await axios.post(`http://localhost:3000/api/interview/resume/pdf/${interviewReportId}`, null, {
+    const response = await axios.post(`https://jobai-ghx2.onrender.com/api/interview/resume/pdf/${interviewReportId}`, null, {
         responseType: "blob",
         withCredentials:true
     })
